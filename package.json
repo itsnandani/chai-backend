@@ -2,9 +2,10 @@
   "name": "chaiorbackend",
   "version": "1.0.0",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "dev": "nodemon src/index.js"
+},
   "author": "Nandani Kumari",
   "license": "ISC",
   "description": "a backend at chai aur code channel - youtube",
@@ -12,5 +13,8 @@
     "javascript",
     "backend",
     "chai"
-  ]
+  ],
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
 }
