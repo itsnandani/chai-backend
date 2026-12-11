@@ -4,8 +4,8 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-  "dev": "nodemon src/index.js"
-},
+    "dev": "nodemon src/index.js"
+  },
   "author": "Nandani Kumari",
   "license": "ISC",
   "description": "a backend at chai aur code channel - youtube",
@@ -15,6 +15,7 @@
     "chai"
   ],
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.14",
+    "prettier": "^3.10.2"
   }
 }
